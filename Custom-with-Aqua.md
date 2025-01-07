@@ -44,6 +44,7 @@ The grappling hook will ignore the collision of those unhookable entities, so if
 Register the collide behavior between your custom entity and the grappling hook. The action parameter is the handle of grappling hook. The collision will be checked at any states (except None). This collision can't prevent the grappling hook hitting solids. If you want a high-priority interaction, use RegisterGrapplingHookInteraction please.
 
 `void RegisterGrapplingHookInteraction(Entity entity, Func<Entity, Vector2, bool> interaction)`
+
 High-priority interaction registration. This interaction will only be handled at Emitting/Bouncing state. The boolean value interaction handler returns indicates whether you should prevent the grappling hook from hitting solids. The first parameter is the handle of grappling hook and the second position is the hitting position between your entity and grappling hook.
 
 ## Examples
