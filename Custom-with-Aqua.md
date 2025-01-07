@@ -45,7 +45,7 @@ Register the collide behavior between your custom entity and the grappling hook.
 
 `void RegisterGrapplingHookInteraction(Entity entity, Func<Entity, Vector2, bool> interaction)`
 
-High-priority interaction registration. This interaction will only be handled at Emitting/Bouncing state. The boolean value interaction handler returns indicates whether you should prevent the grappling hook from hitting solids. The first parameter is the handle of grappling hook and the second position is the hitting position between your entity and grappling hook.
+High-priority interaction registration. This interaction will only be handled at Emitting/Bouncing state. The boolean value interaction handler returns indicates whether you should prevent the grappling hook from hitting solids. The first parameter is the handle of grappling hook and the second position is the hitting position between your entity and grappling hook (This position is inaccurate now, I need to do a raycast to find the hitting point in the future version).
 
 ## Examples
 If you want your custom entity could be hooked by the grappling hook. You could do something like below.
