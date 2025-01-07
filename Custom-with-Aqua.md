@@ -1,7 +1,7 @@
 # Aqua Interop
 ## AquaExports
 If you want to make your custom entities interactable with the grappling hook.
-You can check the AquaExports here.
+You can check the AquaExports [here](https://github.com/wanmaple/Celeste-Aqua/blob/main/Source/Module/ModInterop/AquaExports.cs).
 I'll put the descriptions of each functions here.
 
 `Entity GetGrapplingHook(Player player)`
