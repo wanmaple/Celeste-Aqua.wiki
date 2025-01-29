@@ -6,6 +6,8 @@ There are two ways to setup the parameters of grappling hook.
 
 You can use Change Hook Parameter Trigger to setup the grappling hook. The description will tell value ranges of each parameter.
 
+![image](https://github.com/user-attachments/assets/f093b6e1-495f-4b0e-9792-3f0b86c9a974)
+
 - FeatureEnabled: Whether allows the player to use AQUA grapple.
 - RopeMaterial: The rope material will affect some behaviors in the game, like the interaction between lightning and grapple.
 - RopeLength: Just the grapple rope length.
@@ -46,3 +48,27 @@ DisableUserCustomParameters: true
 However, this method doesn’t support the hot reloading, but will be more convenient than placing a lot of triggers.
 
 AQUAlias use this way to modify the grapple parameters.
+# Entities
+
+## Unhookable Constraint Entities
+
+AQUA provides some kinds of entities to prevent the grappling hook hitting them. There are three ways to handle this.
+
+- **Unhookable Crystal Spinner**: It is just a special crystal spinner which blocks the grappling hook.
+![image](https://github.com/user-attachments/assets/7e2dca0b-30eb-49e9-8556-270ac0f411d7)
+- **Unhookable Area**: It is a general area which blocks the grappling hook. Just cover it onto your tiles or entities, and it is invisible.
+![image](https://github.com/user-attachments/assets/c3ab3775-5b33-4cee-9882-8ed0c08aa00d)
+- **Lightning**: If you set your rope material to metal, then any intersections between lightning and your hook/rope will kill Madeline with an electric shocking.
+
+## Acceleration Area
+
+Since AQUA grapple works with inertia, you might want some solids gain the acceleration some time, then you can use **Acceleration Area**.
+
+**Acceleration Area** only works with Move Block and Kevin so far, but it might supports more entities in the future.
+
+The solids passing through the area will accelerate if the directions are identical, but deaccelerate if the the directions are opposite. And won’t take effect in other cases. And it might change the solid movement direction after the deacceleration.
+
+Kevin only interacts with the area when it’s at angry state.
+
+A easy way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
+![image](https://github.com/user-attachments/assets/9ec29fff-0116-4cdc-95c1-b822957b74d1)
