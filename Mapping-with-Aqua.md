@@ -55,9 +55,13 @@ AQUAlias use this way to modify the grapple parameters.
 AQUA provides some kinds of entities to prevent the grappling hook hitting them. There are three ways to handle this.
 
 - **Unhookable Crystal Spinner**: It is just a special crystal spinner which blocks the grappling hook.
+
 ![image](https://github.com/user-attachments/assets/7e2dca0b-30eb-49e9-8556-270ac0f411d7)
+
 - **Unhookable Area**: It is a general area which blocks the grappling hook. Just cover it onto your tiles or entities, and it is invisible.
+
 ![image](https://github.com/user-attachments/assets/c3ab3775-5b33-4cee-9882-8ed0c08aa00d)
+
 - **Lightning**: If you set your rope material to metal, then any intersections between lightning and your hook/rope will kill Madeline with an electric shocking.
 
 ## Acceleration Area
@@ -71,4 +75,5 @@ The solids passing through the area will accelerate if the directions are identi
 Kevin only interacts with the area when it’s at angry state.
 
 A easy way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
+
 ![image](https://github.com/user-attachments/assets/9ec29fff-0116-4cdc-95c1-b822957b74d1)
