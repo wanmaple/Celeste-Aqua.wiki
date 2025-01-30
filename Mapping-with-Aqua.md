@@ -77,3 +77,12 @@ Kevin only interacts with the area when it’s at angry state.
 A easy way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
 
 ![image](https://github.com/user-attachments/assets/9ec29fff-0116-4cdc-95c1-b822957b74d1)
+
+## Grab Entities toward Madeline
+
+Some entities could be grabbed by the grappling hook.
+
+- Booster (Orange/Purple)
+- Refill (AQUA one)
+
+You can also use Simple Grapple Interaction Assigner to make most entities able to be grabbed to Madeline. However, some modded entities are implemented in different ways so it may not work as you expected.
