@@ -4,7 +4,7 @@ There are two ways to setup the parameters of grappling hook.
 
 ## Through Triggers
 
-You can use Change Hook Parameter Trigger to setup the grappling hook. The description will tell value ranges of each parameter.
+You can use **Change Hook Parameter Trigger** to setup the grappling hook. The description will tell value ranges of each parameter.
 
 ![image](https://github.com/user-attachments/assets/f093b6e1-495f-4b0e-9792-3f0b86c9a974)
 
@@ -15,7 +15,7 @@ You can use Change Hook Parameter Trigger to setup the grappling hook. The descr
 - MaxLineSpeed: The max speed while using grapple mechanics, like swing or double grapple tech.
 - FlyTowardSpeed: The startup speed of double grapple tech.
 
-You can also use Change Gameplay Mode Trigger to change the mode of gameplay.
+You can also use **Change Gameplay Mode Trigger** to change the mode of gameplay.
 
 - Default: No shooting limits.
 - ShootCounter: This mode will limit the shot counts of the grapple.
@@ -89,16 +89,16 @@ Some entities could be grabbed by the grappling hook.
 - Refill (AQUA one)
 - Grappling Refill (Used in another Gameplay Mode)
 
-You can also use Simple Grapple Interaction Assigner to make most entities able to be grabbed to Madeline. However, some modded entities are implemented in different ways so it may not work as you expected.
+You can also use **Simple Grapple Interaction Assigner** to make most entities able to be grabbed to Madeline. However, some modded entities are implemented in different ways so it may not work as you expected.
 
 ## Filters
 
 Filters are the series of entities to ignore some collisions with specific kinds of entities.
 
-- Grapple Filter: The grappling hook can pass through, but player.
-- Booster Filter: The grappling hook and the player in the bubble can pass through. (Some modded bubbles are not exactly boosters, so they might work unexpectly).
-- Gravity Filter: Only can pass through when the gravity circumstance is matched.
+- **Grapple Filter**: The grappling hook can pass through, but player.
+- **Booster Filter**: The grappling hook and the player in the bubble can pass through. (Some modded bubbles are not exactly boosters, so they might work unexpectly).
+- **Gravity Filter**: Only can pass through when the gravity circumstance is matched.
 
 ## Trap Button/Trap Gate
 
-Trap Buttons and Trap Gates with the same Flag work together. Once every trap button collides grapple/player/solids, the gate will open, but close when any of trap button doesn’t collide those any more.
+**Trap Button**s and **Trap Gate**s with the same Flag work together. Once every trap button collides grapple/player/solids, the gate will open, but close when any of trap button doesn’t collide those any more.
