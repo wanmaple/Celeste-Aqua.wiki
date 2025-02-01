@@ -32,6 +32,8 @@ FeatureEnabled: true
 DisableUserCustomParameters: true
 GameplayMode: 1
 InitialShootCount: 0
+MaxShootCount: -1
+ResetCountInTransition: true
 HookSettings:
   EmitSpeed: 900
   RopeLength: 90
