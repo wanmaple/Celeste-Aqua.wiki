@@ -66,15 +66,15 @@ AQUA provides some kinds of entities to prevent the grappling hook hitting them.
 
 ## Acceleration Area
 
-Since AQUA grapple works with inertia, you might want some solids gain the acceleration some time, then you can use **Acceleration Area**.
+Since AQUA grapple works with inertia, you might want some solids gaining the acceleration some time, then you can use **Acceleration Area**.
 
-**Acceleration Area** only works with Move Block and Kevin so far, but it might supports more entities in the future.
+**Acceleration Area** only works with Move Block and Kevin so far, but it might support more entities in the future.
 
-The solids passing through the area will accelerate if the directions are identical, but deaccelerate if the the directions are opposite. And won’t take effect in other cases. And it might change the solid movement direction after the deacceleration.
+The solids passing through the area will get accelerated if the directions are identical, but deaccelerated if the the directions are opposite. And won’t take effect in other cases. And it might change the solid movement direction after the deacceleration.
 
 Kevin only interacts with the area when it’s at angry state.
 
-A easy way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
+A simple way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
 
 ![image](https://github.com/user-attachments/assets/9ec29fff-0116-4cdc-95c1-b822957b74d1)
 
@@ -83,6 +83,20 @@ A easy way to let Madeline gain a huge speed by making use of inertia is putting
 Some entities could be grabbed by the grappling hook.
 
 - Booster (Orange/Purple)
+- Gravity Booster (A version working with GravityHelper)
 - Refill (AQUA one)
+- Grappling Refill (Used in another Gameplay Mode)
 
 You can also use Simple Grapple Interaction Assigner to make most entities able to be grabbed to Madeline. However, some modded entities are implemented in different ways so it may not work as you expected.
+
+## Filters
+
+Filters are the series of entities to ignore some collisions with specific kinds of entities.
+
+- Grapple Filter: The grappling hook can pass through, but player.
+- Booster Filter: The grappling hook and the player in the bubble can pass through. (Some modded bubbles are not exactly boosters, so they might work unexpectly).
+- Gravity Filter: Only can pass through when the gravity circumstance is matched.
+
+## Trap Button/Trap Gate
+
+Trap Buttons and Trap Gates with the same Flag work together. Once every trap button collides grapple/player/solids, the gate will open, but close when any of trap button doesn’t collide those any more.
