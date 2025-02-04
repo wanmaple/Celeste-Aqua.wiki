@@ -14,6 +14,7 @@ You can use **Change Hook Parameter Trigger** to setup the grappling hook. The d
 - EmitSpeed: Shoot speed of the grapple, 900 or greater is recommended.
 - MaxLineSpeed: The max speed while using grapple mechanics, like swing or double grapple tech.
 - FlyTowardSpeed: The startup speed of double grapple tech.
+- DisableGrappleBoost: Ban the grapple boost tech.
 
 You can also use **Change Gameplay Mode Trigger** to change the mode of gameplay.
 
@@ -30,6 +31,7 @@ The format is below:
 HookMaterial: 0
 FeatureEnabled: true
 DisableUserCustomParameters: true
+DisableGrappleBoost: false
 GameplayMode: 1
 InitialShootCount: 0
 MaxShootCount: -1
