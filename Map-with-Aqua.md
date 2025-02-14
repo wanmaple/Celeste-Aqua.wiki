@@ -104,3 +104,19 @@ Filters are the series of entities to ignore some collisions with specific kinds
 ## Trap Button/Trap Gate
 
 **Trap Button**s and **Trap Gate**s with the same Flag work together. Once every trap button collides grapple/player/solids, the gate will open, but close when any of trap button doesn’t collide those any more.
+
+## Grapple Magnet/Magnet Toggles
+
+The grapple magnet will attract your grapple at the shooting state, it will also drag Madeline. Then the grapple will attach to the center of the magnet, just like a normal attachment with solids.
+
+You can toggle the magnet on/off through the magnet toggles.
+
+## Throwables
+
+Throwables except TheoCrystal and Jelly cannot be grabbed by the grapple in default. However you can use ‘Holdable Grapple Interaction Assigner’ to make them be able to grab by the grapple.
+
+The interaction depends on the mass of throwable, the heavier the throwable, the more momentum you get while grappling it.
+
+If the throwable is against the wall when you grapple it, you will get a ‘against-wall boost’.
+
+You can override these parameters through ‘Holdable Grapple Interaction Assigner’ as well.
