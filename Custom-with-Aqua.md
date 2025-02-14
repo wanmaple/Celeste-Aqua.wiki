@@ -68,6 +68,12 @@ bool IsIntersectsWithRope(Entity entity)
 Check whether the entity intersects with the rope.
 
 ```csharp
+void SetEntityAttachCallbacks(Entity entity, Action<Entity> onAttach, Action<Entity> onDetach)
+```
+
+Register callbacks when the entity is attached/detached with the grapple.
+
+```csharp
 void RegisterGrapplingHookCollision(Entity entity, Action<Entity> action)
 ```
 
