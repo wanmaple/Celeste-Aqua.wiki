@@ -113,7 +113,7 @@ You can toggle the magnet on/off through the magnet toggles.
 
 ## Throwables
 
-Throwables except TheoCrystal and Jelly cannot be grabbed by the grapple in default. However you can use ‘Holdable Grapple Interaction Assigner’ to make them be able to grab by the grapple.
+Throwables except TheoCrystal and Jelly cannot be grabbed by the grapple in default. However you can use ‘Holdable Grapple Interaction Assigner’ to make them be able to grab by the grapple (including the holdables with Eevee Helper).
 
 The interaction depends on the mass of throwable, the heavier the throwable, the more momentum you get while grappling it.
 
