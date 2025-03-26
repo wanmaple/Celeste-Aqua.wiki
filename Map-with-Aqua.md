@@ -33,7 +33,7 @@ HookMaterial: 0
 FeatureEnabled: true
 DisableUserCustomParameters: true
 DisableGrappleBoost: false
-ShortDistanceGrappleBoost: true
+ShortDistanceGrappleBoost: false
 GameplayMode: 1
 InitialShootCount: 0
 MaxShootCount: -1
