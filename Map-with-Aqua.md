@@ -6,16 +6,18 @@ There are two ways to setup the parameters of grappling hook.
 
 You can use **Change Hook Parameter Trigger** to setup the grappling hook. The description will tell value ranges of each parameter.
 
-![image](https://github.com/user-attachments/assets/f093b6e1-495f-4b0e-9792-3f0b86c9a974)
-
-- FeatureEnabled: Whether allows the player to use AQUA grapple.
+- FeatureEnabled: Whether allows player to use AQUA grapple.
 - RopeMaterial: The rope material will affect some behaviors in the game, like the interaction between lightning and grapple.
-- RopeLength: Just the grapple rope length.
+- RopeLength: Rope length of grapple.
 - EmitSpeed: Shoot speed of the grapple, 900 or greater is recommended.
-- MaxLineSpeed: The max speed while using grapple mechanics, like swing or double grapple tech.
-- FlyTowardSpeed: The startup speed of double grapple tech.
+- MaxLineSpeed: The max speed while using grapple mechanics, like swing or grapple boost.
+- FlyTowardSpeed: Added speed of grapple boost.
+- ActorPullForce: The force to pull a holdable.
+- SwingJumpStaminaCost: The stamina cost of one grapple jump.
 - DisableGrappleBoost: Ban the grapple boost tech.
 - ShortDistanceGrappleBoost: Enable player to grapple boost in 8 px distance, defaultly false.
+- Ungrapple16Direction: The speed will be turn to 16-direction after ungrapple.
+- HookStyle: The style set of grapple sprite.
 
 You can also use **Change Gameplay Mode Trigger** to change the mode of gameplay.
 
@@ -32,9 +34,10 @@ The format is below:
 HookMaterial: 0
 FeatureEnabled: true
 DisableUserCustomParameters: true
-DisableGrappleBoost: false
+DisableGrappleBoost: true
 ShortDistanceGrappleBoost: false
-GameplayMode: 1
+Ungrapple16Direction: true
+GameplayMode: 0
 InitialShootCount: 0
 MaxShootCount: -1
 ResetCountInTransition: true
@@ -43,6 +46,7 @@ HookSettings:
   RopeLength: 90
   MaxLineSpeed: 450
   FlyTowardSpeed: 325
+  SwingJumpStaminaCost: 30
 ```
 
 You can prevent the player from modifying the grapple parameters in MOD Settings by add the following line in extra meta file.
@@ -51,22 +55,23 @@ You can prevent the player from modifying the grapple parameters in MOD Settings
 DisableUserCustomParameters: true
 ```
 
-However, this method doesn’t support the hot reloading, but will be more convenient than placing a lot of triggers.
+However, this method doesn’t support hot reloading, but will be more convenient than placing a lot of triggers.
 
-AQUAlias use this way to modify the grapple parameters.
 # Entities
 
 ## Unhookable Constraint Entities
 
 AQUA provides some kinds of entities to prevent the grappling hook hitting them. There are three ways to handle this.
 
-- **Unhookable Crystal Spinner**: It is just a special crystal spinner which blocks the grappling hook.
-
-![image](https://github.com/user-attachments/assets/7e2dca0b-30eb-49e9-8556-270ac0f411d7)
+- **Unhookable Crystal Spinner**: A special crystal spinner which blocks the grappling hook.
 
 - **Unhookable Area**: It is a general area which blocks the grappling hook. Just cover it onto your tiles or entities, and it is invisible.
 
-![image](https://github.com/user-attachments/assets/c3ab3775-5b33-4cee-9882-8ed0c08aa00d)
+- **Unhookable Ice Wall**: Special ice wall which blocks the grappling hook.
+
+- **Unhookable Spikes**: Special spikes which blocks the grappling hook.
+
+- **Unhookable Tile Controller**: You can setup unhookable tiletypes through this.
 
 - **Lightning**: If you set your rope material to metal, then any intersections between lightning and your hook/rope will kill Madeline with an electric shocking.
 
@@ -79,10 +84,6 @@ Since AQUA grapple works with inertia, you might want some solids gaining the ac
 The solids passing through the area will get accelerated if the directions are identical, but deaccelerated if the the directions are opposite. And won’t take effect in other cases. And it might change the solid movement direction after the deacceleration.
 
 Kevin only interacts with the area when it’s at angry state.
-
-A simple way to let Madeline gain a huge speed by making use of inertia is putting two adjacent opposite direction Acceleration Areas.
-
-![image](https://github.com/user-attachments/assets/9ec29fff-0116-4cdc-95c1-b822957b74d1)
 
 ## Grab Entities toward Madeline
 
@@ -110,8 +111,17 @@ Filters are the series of entities to ignore some collisions with specific kinds
 ## Grapple Magnet/Magnet Toggles
 
 The grapple magnet will attract your grapple at the shooting state, it will also drag Madeline. Then the grapple will attach to the center of the magnet, just like a normal attachment with solids.
+There are also Grapple Magnet Zippers/Swap Grapple Magnet/Fall Grapple Magnet/Move Grapple Magnet entities, which are similar with related vanilla entities.
 
 You can toggle the magnet on/off through the magnet toggles.
+
+## Booster Transporter
+If a booster collides the transporter(Not boosting player), the transporter will absorb the booster and release it at the exit.
+You can change the respawn position to the exit position as well.
+
+## Grapple Attack Kevin/Grapple Attack Assigner
+Grapple Attack Kevin could be triggered by grappling it.
+Most modded Kevins (Inherits CrushBlock) could also gain this ability by overlapping Grapple Attack Assigner.
 
 ## Throwables
 
